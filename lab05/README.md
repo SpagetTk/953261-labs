@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Pongphat Sermpanich |
+| **Nickname** | Tonkla |
+| **Student ID** | 692115029 |
 | **Section** | 701 |
 
 ## How to run
@@ -21,7 +21,10 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 | Address | Template | Data it gets |
 |---|---|---|
 | `/` | `home.ejs` | `title`, `shop` |
-| _add one row for each of your routes_ | | |
+| `/menu` | `menu.ejs` | `title`, `items` |
+| `/menu/:id` | `item.ejs` | `title`, `item` |
+| `/about` | `about.ejs` | `title`, `shop` |
+| unknown address | `404.ejs` | `title` |
 
 ## Screenshot
 
@@ -31,8 +34,8 @@ _Take a screenshot of your /menu page: save it as `screenshot.png` in lab05 and 
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: what is the difference between `<% %>`, `<%= %>` and `<%- %>`? Why do we use partials?_
+`<% %>` runs JavaScript but does not print output, while `<%= %>` safely prints a value into the HTML. `<%- %>` prints output without escaping and is used in this lab to include partial templates. Partials let repeated header, footer, and head markup live in one place and be reused across every page.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+Used GitHub Copilot to explain errors and help implement the Express routes and EJS templates.

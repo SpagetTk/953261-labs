@@ -41,7 +41,9 @@ app.get("/menu/:id", (req, res) => {
 });
 
 // Task 6 (solo) — GET /about → render views/about.ejs with { title: "About", shop }
-// TODO
+app.get("/about", (req, res) => {
+  res.render("about", { title: "About", shop });
+});
 
 // Task 5 — any other address → status 404, render views/404.ejs.  Keep it LAST.
 app.use((req, res) => {
